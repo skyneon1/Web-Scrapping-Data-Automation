@@ -1,0 +1,12 @@
+requests
+beautifulsoup4
+selenium
+webdriver-manager
+pandas
+openpyxl
+matplotlib
+fastapi
+uvicorn
+sqlmodel
+SQLAlchemy>=2.0
+aiosqlite

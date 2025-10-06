@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Scraping Dashboard</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script>window.API_BASE = '';</script>
+  <script defer src="/static/main.js"></script>
+  <style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu;}</style>
+  </head>
+<body>
+  <header>
+    <h1>Web Scraping & Data Automation</h1>
+  </header>
+  <main>
+    <section class="actions">
+      <button id="btn-scrape-tc">Scrape TechCrunch</button>
+      <button id="btn-scrape-rok">Scrape RemoteOK</button>
+      <span id="status"></span>
+    </section>
+    <section class="generic">
+      <input id="generic-url" placeholder="https://example.com" style="min-width: 360px;" />
+      <input id="generic-selector" placeholder="Optional CSS selector (e.g., a.post)" style="min-width: 280px;" />
+      <input id="generic-source" placeholder="Optional source label" style="min-width: 200px;" />
+      <button id="btn-scrape-url">Scrape URL</button>
+    </section>
+    <section class="filters">
+      <input id="search" placeholder="Search title..." />
+      <select id="source">
+        <option value="">All sources</option>
+        <option>TechCrunch</option>
+        <option>RemoteOK</option>
+      </select>
+      <button id="btn-refresh">Refresh</button>
+    </section>
+    <section>
+      <canvas id="chart" height="120"></canvas>
+    </section>
+    <section>
+      <table id="items">
+        <thead>
+          <tr>
+            <th>Source</th><th>Title</th><th>Company</th><th>Link</th><th>Created</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>
+
+
